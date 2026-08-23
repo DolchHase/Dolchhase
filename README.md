@@ -8,4 +8,6 @@ Cuddle or cudcomf freely even if not in the same fandom or non oomf unless I hav
 
 DO NOT COPY!! Do not copy or take inspo without my knowledge. Me or any of my friends. 
 
+Profile pronoun changes according to how I feel about that moment
+
 Most important things about me are on my [Carrd](https://valentonya.carrd.co/) 
